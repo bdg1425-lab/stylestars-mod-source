@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "stylestars",
+  "version": "${version}",
+  "name": "Style Stars",
+  "description": "Hiệu ứng ngôi sao lấp lánh xung quanh người chơi (lấy cảm hứng từ cosmetic Style Stars). Hỗ trợ Minecraft 1.20.1 - 1.21.1.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.stylestars.StyleStarsMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.20.1 <=1.21.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
